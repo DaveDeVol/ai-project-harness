@@ -1,0 +1,16 @@
+# Keep private project records local.
+/harness/issues/*
+!/harness/issues/.gitignore
+/harness/receipts/
+/receipts/
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.sqlite*
+*.log
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store

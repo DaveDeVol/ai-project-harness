@@ -1,0 +1,45 @@
+{
+  "id": "DB-0001",
+  "kind": "bug",
+  "title": "Adjacent UTC days both count midnight",
+  "status": "open",
+  "owner": "reporting team",
+  "priority_and_reason": "UNKNOWN. The trial recorded an impact but assigned no priority.",
+  "found_utc": "2026-12-30T04:11:12Z",
+  "discovery_receipt_ref": "trial-original.json#/discovery_receipt",
+  "source_revision_or_edition": "src/daybook.py SHA-256 9bfa883ceceea2f736236e74696783312bdda884dfabce18b06d48c84259f51a",
+  "location": "src/daybook.py:3 daily_count",
+  "expected": "Counts 0 on Jan 1, 1 on Jan 2 per docs/rules.md line 1.",
+  "observed": "Counts 1 on each day.",
+  "safe_reproduction": [
+    "Pass a single event at 2025-01-02T00:00:00Z to daily_count for Jan 1 UTC midnight to Jan 2 UTC midnight, then Jan 2 to Jan 3. Use timezone-aware datetime objects."
+  ],
+  "evidence_refs": [
+    "before.py",
+    "trial-original.json#/revision",
+    "trial-original.json#/expected",
+    "trial-original.json#/actual"
+  ],
+  "impact": "Summing adjacent days double-counts an event at the shared boundary.",
+  "unknowns": [
+    "No individual assignee was recorded.",
+    "The set of public callers is unknown.",
+    "Independent validation was pending at discovery."
+  ],
+  "acceptance_checks": [
+    "Check shared UTC midnight counts (0,1) on adjacent dates, then second reviewer verifies tested revision per docs/rules.md."
+  ],
+  "related_ids": [],
+  "history": [
+    "2026-12-30T04:11:12Z — R1 recorded the boundary mismatch. The issue was open at discovery."
+  ],
+  "resolution": {
+    "change_ref": null,
+    "failed_before": null,
+    "passed_after": null,
+    "independent_review_ref": null,
+    "runtime_proof_or_explanation": "Not applicable. This exercise uses a local Python function with no deployed service.",
+    "approval_ref": null,
+    "closed_utc": null
+  }
+}

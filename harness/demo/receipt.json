@@ -1,0 +1,48 @@
+{
+  "scope": "Synthetic, read-only. All 11 lists, DEMO-001 through DEMO-186.",
+  "revision": "demo-inventory-v1",
+  "cutoff_utc": "2025-04-16T15:07:31Z",
+  "claim": "How many tasks actually have status resolved? Use all source keys.",
+  "check": "Group by literal status. For resolved rows only, inspect the JSON type of passes.",
+  "legacy_claim": {
+    "resolved": 150
+  },
+  "gaps": [
+    "Stored flags alone cannot establish acceptance on the current build."
+  ],
+  "handoff": "Reviewer: recount the snapshot. Then request current test evidence for release-critical IDs.",
+  "sources": {
+    "fixtures/list-01.json": "sha256:689a2323c1b2eea99c0d77dc91411971a761bb5d81e7f69c4d3e51041cbfd769",
+    "fixtures/list-02.json": "sha256:fbfe8c0987cad0120c8d3c24c380831f0f28fe06fec2af3beda78f70cf30be35",
+    "fixtures/list-03.json": "sha256:54a648c5b7c7bd640b9598dd97ce1fbcbd4d521c1f6d6e3a317baae06949358a",
+    "fixtures/list-04.json": "sha256:dcd658ddb094b8175bd4cc9f765c76a32bdbba093246f24008ece32461a9ce1b",
+    "fixtures/list-05.json": "sha256:dcf808aded99733dbc6ee59bce3245e0cfdb5babc682a39cb0336e067fc06dc2",
+    "fixtures/list-06.json": "sha256:6b5751fe80dca552dcf4631e56f846e5a4dad2b0adf78f3f7df0ec6923d85021",
+    "fixtures/list-07.json": "sha256:0840482f4f8dfac472d11b86ed4c7e7e6cb5b24dc63a1f0902ae08f0595718c6",
+    "fixtures/list-08.json": "sha256:80fa04d7d6239f5b46cc1c29ef9375f6b8b640e921dd8401ee74412e9c5d4f4e",
+    "fixtures/list-09.json": "sha256:75e6656539ee8422a957475178498c3f484282c8d71ba3a4c6b28ef1b595c5d6",
+    "fixtures/list-10.json": "sha256:00f10fa108e68a9397790b9cdfa82cd8fe5a77ec5920fbf7f7f9cc5f769d6772",
+    "fixtures/list-11.json": "sha256:c7512345922d25665b475a7db26a60d3a273419b776ebc16f3593c5272f25c21"
+  },
+  "counts": {
+    "lists": 11,
+    "tasks": 186,
+    "by_status": {
+      "deferred": 9,
+      "deprecated": 7,
+      "in_progress": 1,
+      "open": 34,
+      "pending": 1,
+      "resolved": 129,
+      "wontfix": 5
+    },
+    "dispositions": 150,
+    "resolved_passes": {
+      "false": 15,
+      "missing_or_null": 56,
+      "non_boolean": 1,
+      "true": 57
+    }
+  },
+  "legacy_verdict": "CONTRADICTED"
+}

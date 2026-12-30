@@ -1,0 +1,30 @@
+{
+  "id": null,
+  "kind": "bug_or_document_issue",
+  "title": null,
+  "status": "open",
+  "owner": null,
+  "priority_and_reason": null,
+  "found_utc": null,
+  "discovery_receipt_ref": null,
+  "source_revision_or_edition": null,
+  "location": null,
+  "expected": null,
+  "observed": null,
+  "safe_reproduction": [],
+  "evidence_refs": [],
+  "impact": null,
+  "unknowns": [],
+  "acceptance_checks": [],
+  "related_ids": [],
+  "history": [],
+  "resolution": {
+    "change_ref": null,
+    "failed_before": null,
+    "passed_after": null,
+    "independent_review_ref": null,
+    "runtime_proof_or_explanation": null,
+    "approval_ref": null,
+    "closed_utc": null
+  }
+}

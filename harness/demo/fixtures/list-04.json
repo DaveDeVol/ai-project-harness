@@ -1,0 +1,19 @@
+[
+  {"id": "DEMO-004", "status": "resolved"},
+  {"id": "DEMO-015", "status": "open"},
+  {"id": "DEMO-026", "status": "wontfix"},
+  {"id": "DEMO-037", "status": "resolved", "passes": true},
+  {"id": "DEMO-048", "status": "resolved", "passes": false},
+  {"id": "DEMO-059", "status": "resolved"},
+  {"id": "DEMO-070", "status": "open"},
+  {"id": "DEMO-081", "status": "deferred"},
+  {"id": "DEMO-092", "status": "resolved", "passes": true},
+  {"id": "DEMO-103", "status": "resolved", "passes": true},
+  {"id": "DEMO-114", "status": "resolved", "passes": null},
+  {"id": "DEMO-125", "status": "resolved"},
+  {"id": "DEMO-136", "status": "open"},
+  {"id": "DEMO-147", "status": "resolved", "passes": true},
+  {"id": "DEMO-158", "status": "resolved", "passes": true},
+  {"id": "DEMO-169", "status": "resolved", "passes": null},
+  {"id": "DEMO-180", "status": "resolved"}
+]

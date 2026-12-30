@@ -1,0 +1,19 @@
+{
+  "id": "DB-0001",
+  "status": "open",
+  "summary": "Adjacent UTC days both count midnight",
+  "owner": "reporting team",
+  "assigned_to": "UNKNOWN",
+  "expected": "Counts 0 on Jan 1, 1 on Jan 2 per docs/rules.md line 1.",
+  "actual": "Counts 1 on each day.",
+  "reproduction": "Pass a single event at 2025-01-02T00:00:00Z to daily_count for Jan 1 UTC midnight to Jan 2 UTC midnight, then Jan 2 to Jan 3. Use timezone-aware datetime objects.",
+  "revision": "src/daybook.py SHA-256 9bfa883ceceea2f736236e74696783312bdda884dfabce18b06d48c84259f51a",
+  "observed_utc": "2026-12-30T04:11:12Z",
+  "impact": "Summing adjacent days double-counts an event at the shared boundary.",
+  "location": "src/daybook.py:3 daily_count",
+  "discovery_receipt": "R1. UTC API review, impact and capture v1.0.0. Read-only source and authorized local Python -B probe plus one filing. README.md, docs/rules.md and src/daybook.py inspected. Both expected intervals checked at observed UTC. Public callers UNKNOWN. No code changes. Next check for reporting team is a regression test.",
+  "acceptance_test": "Check shared UTC midnight counts (0,1) on adjacent dates, then second reviewer verifies tested revision per docs/rules.md.",
+  "hypotheses": [],
+  "independent_validation": "pending",
+  "runtime_evidence": "Not applicable per docs/rules.md."
+}
