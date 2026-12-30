@@ -6,7 +6,9 @@ I built this starter for a problem I kept running into. I could hand a coding ag
 
 A **receipt** records the question, source versions, coverage, checks, results and open decisions. The harness gives each job a repeatable procedure. You can take a receipt into another session, use a different model or check the work yourself.
 
-[Open the prompt picker](https://davedevol.github.io/ai-project-harness/) · [Get the starter kit](https://github.com/DaveDeVol/ai-project-harness/releases/latest) · [Browse all 17 jobs](harness/README.md#prompt-index)
+[Browse all 17 prompts](harness/README.md#prompt-index) · [See a sample receipt](harness/demo/receipt.json) · [Get the starter kit](https://github.com/DaveDeVol/ai-project-harness/releases/latest)
+
+For the offline prompt picker, download **AI-Harness-Starter.zip** from the release, extract it and open **AI-Harness-Prompts.html** in your browser.
 
 ## Try to prove the dashboard wrong
 
